@@ -4,5 +4,5 @@
 **YouTube Video Link:** (https://youtu.be/ZgWDaFpa9bw) \
 **APIs:** Itunes Search API (https://performance-partners.apple.com/search-api) \
 **Contact Email:**  learl1@terpmail.umd.edu \
-**Deployed App Link:** https://335guesslefm.onrender.com/ \
+**Deployed App Link:** https://three35guesslefm.onrender.com/ \
 **AI Use:** 1. ChatGPT
