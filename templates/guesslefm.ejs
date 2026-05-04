@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head> 
+		<meta charset="utf-8">
+        <title>Guessle FM</title>
+        <script src="/guesslefm.js" defer></script>
+		<link rel="stylesheet" href="/guesslefm.css" type="text/css">
+        <link href="https://fonts.googleapis.com/css2?family=Audiowide&family=Rouge+Script&display=swap" rel="stylesheet">
+	</head>
+
+    <body> 
+        <h1>Guessle FM</h1>
+        <div id="game"> 
+            <h3>Insert your artist and get ready to guess the song</h3>
+
+            <form>
+                Enter a username to save your score: <input type="text" id="user"><br>
+                Enter an artist: <input type="text" id="artist" value="Justin Bieber"><br>
+                <input type="button" value="Generate Song" onclick="searchSong()">
+
+                <input type="button" value="Play" onclick="playSong()">
+                <input type="button" value="Skip" onclick="skip()"><br>
+                <progress id="progressBar" value="0" max="100"></progress><br>
+
+                <input id="songGuess" list="songInput" placeholder="Guess the song">
+                <datalist id="songInput"></datalist>
+                <input type="button" value="Submit Song Guess" id="guessButton" onclick="guess()">
+
+                <div id="display"></div>
+            </form>
+        </div>
+        <hr>
+        <a href="http://localhost:3000/scores">Score Options</a>
+    </body>
+</html>
