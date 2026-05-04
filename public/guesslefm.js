@@ -108,7 +108,7 @@ async function saveScore() {
     const button = document.querySelector("#guessButton");
     button.style.display = 'none';
     try {
-        const response = await fetch(`http://localhost:3000/save-score`, {
+        const response = await fetch(`/save-score`, {
             method: "POST",
             headers: {
                 "Content-Type": "application/json"
